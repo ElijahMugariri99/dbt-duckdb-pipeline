@@ -9,7 +9,11 @@ wheels/
 # Virtual environments
 .venv
 .vscode
+
 # Data files
 data/
 *.duckdb
 logs/
+
+# dbt generated files
+.user.yml
